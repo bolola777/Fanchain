@@ -1,2 +1,3 @@
 # Fanchain
 Fanchain
+FAN
